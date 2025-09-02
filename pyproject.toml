@@ -1,0 +1,40 @@
+[project]
+name = "finetune_llm"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "absl-py>=2.3.1",
+    "accelerate>=1.10.1",
+    "bert-score>=0.3.13",
+    "bitsandbytes>=0.47.0",
+    "colorama>=0.4.6",
+    "datasets>=4.0.0",
+    "deepeval>=3.4.2",
+    "evaluate>=0.4.5",
+    "hf-xet>=1.1.9",
+    "litellm>=1.76.0",
+    "nltk>=3.9.1",
+    "peft>=0.17.1",
+    "pydantic>=2.11.7",
+    "ragas>=0.3.2",
+    "rouge-score>=0.1.2",
+    "torch==2.5.1+cu124",
+    "torchaudio==2.5.1+cu124",
+    "torchvision==0.20.1+cu124",
+    "tqdm>=4.67.1",
+    "transformers>=4.55.4",
+    "trl>=0.21.0",
+]
+
+
+[tool.uv.sources]
+torch = { index = "pytorch-cu124" }
+torchvision = { index = "pytorch-cu124" }
+torchaudio = { index = "pytorch-cu124" }
+
+[[tool.uv.index]]
+name = "pytorch-cu124"
+url = "https://download.pytorch.org/whl/cu124"
+explicit = true

@@ -1,0 +1,17 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+complete_checkpoint
+final_model
+meta-llama
+workspace
+.python-version
+main.py
+test_deepeval_eval.py

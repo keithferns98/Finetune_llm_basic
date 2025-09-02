@@ -1,0 +1,2 @@
+FROM llama3.2:1b
+ADAPTER C:\Users\keith\implementations\finetuning_llm\finetune_llm\final_model
